@@ -1,8 +1,5 @@
 # C Programming Mastery
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![C Programming Banner](assets/banner.png)
 
 ![GitHub license](https://img.shields.io/github/license/bahattinyunuscetin/fehmiuyar-youtube-c?style=flat-square&color=blue)
